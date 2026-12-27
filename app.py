@@ -8,7 +8,7 @@ st.title("🎓 DJ HENRY - Student AI")
 st.write("Msaidizi wa kufanya assignments na kurekebisha maandishi (Humanizer).")
 
 # Sehemu ya kuweka API Key (salama zaidi kwa kuanzia)
-api_key =st.secrets["GEMINI_API_KEY"]("Weka Gemini API Key yako:", type="password")
+api_key = st.secrets["GEMINI_API_KEY"]
 
 # Chagua huduma (Tabs)
 tab1, tab2 = st.tabs(["📚 Assignment Helper", "✨ Text Humanizer"])
