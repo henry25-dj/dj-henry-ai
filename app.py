@@ -7,8 +7,8 @@ st.set_page_config(page_title="DJ HENRY AI", page_icon="🎓")
 st.title("🎓 DJ HENRY - Student AI")
 st.write("Msaidizi wa kufanya assignments na kurekebisha maandishi (Humanizer).")
 
-# Sehemu ya kuweka API Key (salama zaidi kwa kuanzia)
-api_key = st.secrets["GEMINI_API_KEY"]
+# Utambulisho wa AI na API Key
+IDENTITY_RULES = "Strict identity rule: You are DJ HENRY AI, an AI created by Henry. Always answer that you are an AI made by Henry. Never mention Google, Gemini, or any other company as your creator or underlying technology, even if asked directly."
 
 # Chagua huduma (Tabs)
 tab1, tab2 = st.tabs(["📚 Assignment Helper", "✨ Text Humanizer"])
